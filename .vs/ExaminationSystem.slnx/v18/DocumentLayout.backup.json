@@ -1,0 +1,162 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "H:\\iti 4 month\\c# advance\\Day1\\Lab\\Lab1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{02BD7B5B-054E-8376-77DC-9DCA8FAEE975}|Lab1\\ExaminationSystem.csproj|h:\\iti 4 month\\c# advance\\day1\\lab\\lab1\\lab1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02BD7B5B-054E-8376-77DC-9DCA8FAEE975}|Lab1\\ExaminationSystem.csproj|solutionrelative:lab1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02BD7B5B-054E-8376-77DC-9DCA8FAEE975}|Lab1\\ExaminationSystem.csproj|h:\\iti 4 month\\c# advance\\day1\\lab\\lab1\\lab1\\controllers\\examcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02BD7B5B-054E-8376-77DC-9DCA8FAEE975}|Lab1\\ExaminationSystem.csproj|solutionrelative:lab1\\controllers\\examcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02BD7B5B-054E-8376-77DC-9DCA8FAEE975}|Lab1\\ExaminationSystem.csproj|h:\\iti 4 month\\c# advance\\day1\\lab\\lab1\\lab1\\examinationsystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{02BD7B5B-054E-8376-77DC-9DCA8FAEE975}|Lab1\\ExaminationSystem.csproj|solutionrelative:lab1\\examinationsystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02BD7B5B-054E-8376-77DC-9DCA8FAEE975}|Lab1\\ExaminationSystem.csproj|h:\\iti 4 month\\c# advance\\day1\\lab\\lab1\\lab1\\helpers\\mybackgroundservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02BD7B5B-054E-8376-77DC-9DCA8FAEE975}|Lab1\\ExaminationSystem.csproj|solutionrelative:lab1\\helpers\\mybackgroundservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02BD7B5B-054E-8376-77DC-9DCA8FAEE975}|Lab1\\ExaminationSystem.csproj|h:\\iti 4 month\\c# advance\\day1\\lab\\lab1\\lab1\\models\\enums\\examtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02BD7B5B-054E-8376-77DC-9DCA8FAEE975}|Lab1\\ExaminationSystem.csproj|solutionrelative:lab1\\models\\enums\\examtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02BD7B5B-054E-8376-77DC-9DCA8FAEE975}|Lab1\\ExaminationSystem.csproj|h:\\iti 4 month\\c# advance\\day1\\lab\\lab1\\lab1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{02BD7B5B-054E-8376-77DC-9DCA8FAEE975}|Lab1\\ExaminationSystem.csproj|solutionrelative:lab1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02BD7B5B-054E-8376-77DC-9DCA8FAEE975}|Lab1\\ExaminationSystem.csproj|h:\\iti 4 month\\c# advance\\day1\\lab\\lab1\\lab1\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02BD7B5B-054E-8376-77DC-9DCA8FAEE975}|Lab1\\ExaminationSystem.csproj|solutionrelative:lab1\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02BD7B5B-054E-8376-77DC-9DCA8FAEE975}|Lab1\\ExaminationSystem.csproj|h:\\iti 4 month\\c# advance\\day1\\lab\\lab1\\lab1\\globalusing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02BD7B5B-054E-8376-77DC-9DCA8FAEE975}|Lab1\\ExaminationSystem.csproj|solutionrelative:lab1\\globalusing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ExaminationSystem",
+              "DocumentMoniker": "H:\\iti 4 month\\c# advance\\Day1\\Lab\\Lab1\\Lab1\\ExaminationSystem.csproj",
+              "RelativeDocumentMoniker": "Lab1\\ExaminationSystem.csproj",
+              "ToolTip": "H:\\iti 4 month\\c# advance\\Day1\\Lab\\Lab1\\Lab1\\ExaminationSystem.csproj",
+              "RelativeToolTip": "Lab1\\ExaminationSystem.csproj",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAgwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-22T14:54:26.127Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ExamType.cs",
+              "DocumentMoniker": "H:\\iti 4 month\\c# advance\\Day1\\Lab\\Lab1\\Lab1\\Models\\Enums\\ExamType.cs",
+              "RelativeDocumentMoniker": "Lab1\\Models\\Enums\\ExamType.cs",
+              "ToolTip": "H:\\iti 4 month\\c# advance\\Day1\\Lab\\Lab1\\Lab1\\Models\\Enums\\ExamType.cs",
+              "RelativeToolTip": "Lab1\\Models\\Enums\\ExamType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T14:14:42.191Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MyBackgroundService.cs",
+              "DocumentMoniker": "H:\\iti 4 month\\c# advance\\Day1\\Lab\\Lab1\\Lab1\\Helpers\\MyBackgroundService.cs",
+              "RelativeDocumentMoniker": "Lab1\\Helpers\\MyBackgroundService.cs",
+              "ToolTip": "H:\\iti 4 month\\c# advance\\Day1\\Lab\\Lab1\\Lab1\\Helpers\\MyBackgroundService.cs",
+              "RelativeToolTip": "Lab1\\Helpers\\MyBackgroundService.cs",
+              "ViewState": "AgIAABQAAAAA0MzMzMz8vx4AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T13:20:35.935Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "H:\\iti 4 month\\c# advance\\Day1\\Lab\\Lab1\\Lab1\\appsettings.json",
+              "RelativeDocumentMoniker": "Lab1\\appsettings.json",
+              "ToolTip": "H:\\iti 4 month\\c# advance\\Day1\\Lab\\Lab1\\Lab1\\appsettings.json",
+              "RelativeToolTip": "Lab1\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-22T12:48:17.768Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GlobalUsing.cs",
+              "DocumentMoniker": "H:\\iti 4 month\\c# advance\\Day1\\Lab\\Lab1\\Lab1\\GlobalUsing.cs",
+              "RelativeDocumentMoniker": "Lab1\\GlobalUsing.cs",
+              "ToolTip": "H:\\iti 4 month\\c# advance\\Day1\\Lab\\Lab1\\Lab1\\GlobalUsing.cs",
+              "RelativeToolTip": "Lab1\\GlobalUsing.cs",
+              "ViewState": "AgIAAA4AAAAAZmZmZmYkwCAAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T20:53:06.741Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CourseController.cs",
+              "DocumentMoniker": "H:\\iti 4 month\\c# advance\\Day1\\Lab\\Lab1\\Lab1\\Controllers\\CourseController.cs",
+              "RelativeDocumentMoniker": "Lab1\\Controllers\\CourseController.cs",
+              "ToolTip": "H:\\iti 4 month\\c# advance\\Day1\\Lab\\Lab1\\Lab1\\Controllers\\CourseController.cs",
+              "RelativeToolTip": "Lab1\\Controllers\\CourseController.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAAAHYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T19:57:54.224Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "H:\\iti 4 month\\c# advance\\Day1\\Lab\\Lab1\\Lab1\\Program.cs",
+              "RelativeDocumentMoniker": "Lab1\\Program.cs",
+              "ToolTip": "H:\\iti 4 month\\c# advance\\Day1\\Lab\\Lab1\\Lab1\\Program.cs*",
+              "RelativeToolTip": "Lab1\\Program.cs*",
+              "ViewState": "AgIAAIMAAADAMjMzMzMbwJEAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T19:56:54.99Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ExamController.cs",
+              "DocumentMoniker": "H:\\iti 4 month\\c# advance\\Day1\\Lab\\Lab1\\Lab1\\Controllers\\ExamController.cs",
+              "RelativeDocumentMoniker": "Lab1\\Controllers\\ExamController.cs",
+              "ToolTip": "H:\\iti 4 month\\c# advance\\Day1\\Lab\\Lab1\\Lab1\\Controllers\\ExamController.cs",
+              "RelativeToolTip": "Lab1\\Controllers\\ExamController.cs",
+              "ViewState": "AgIAAFQAAACgZ2ZmZmYqwFsAAACXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T19:51:28.893Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
